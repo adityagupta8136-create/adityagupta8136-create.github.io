@@ -32,6 +32,42 @@
      ------------------------------------------------------------------------- */
   function getProjectPreview(type) {
     const previews = {
+      database: `
+        <svg viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Employee Management System MySQL CRUD preview">
+          <rect width="640" height="380" fill="#FAFAFA"/>
+          <rect x="64" y="48" width="512" height="284" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+          <!-- Header bar -->
+          <text x="96" y="88" fill="#111111" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">employee_db.employees</text>
+          <rect x="442" y="70" width="102" height="24" rx="12" fill="#EFF6FF"/>
+          <text x="493" y="86" text-anchor="middle" fill="#2563EB" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">PyMySQL CRUD</text>
+          <line x1="64" y1="108" x2="576" y2="108" stroke="#F0F1F3" stroke-width="1.5"/>
+          <!-- Table header -->
+          <text x="96" y="134" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10.5">ID</text>
+          <text x="148" y="134" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10.5">NAME</text>
+          <text x="296" y="134" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10.5">DEPT</text>
+          <text x="448" y="134" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10.5">SALARY</text>
+          <!-- Rows -->
+          <rect x="88" y="148" width="464" height="38" rx="8" fill="#FAFAFA" stroke="#F0F1F3"/>
+          <text x="96" y="172" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="12">01</text>
+          <text x="148" y="172" fill="#111111" font-family="Inter, sans-serif" font-size="12.5" font-weight="500">Aarav Sharma</text>
+          <text x="296" y="172" fill="#52525B" font-family="Inter, sans-serif" font-size="12">Engineering</text>
+          <text x="448" y="172" fill="#111111" font-family="JetBrains Mono, monospace" font-size="12">85000.00</text>
+
+          <rect x="88" y="194" width="464" height="38" rx="8" fill="#FFFFFF" stroke="#F0F1F3"/>
+          <text x="96" y="218" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="12">02</text>
+          <text x="148" y="218" fill="#111111" font-family="Inter, sans-serif" font-size="12.5" font-weight="500">Priya Verma</text>
+          <text x="296" y="218" fill="#52525B" font-family="Inter, sans-serif" font-size="12">AI Research</text>
+          <text x="448" y="218" fill="#111111" font-family="JetBrains Mono, monospace" font-size="12">92000.00</text>
+          <!-- Operation pills -->
+          <rect x="96" y="260" width="76" height="28" rx="8" fill="#111111"/>
+          <text x="134" y="278" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10.5">INSERT</text>
+          <rect x="184" y="260" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+          <text x="222" y="278" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="10.5">SELECT</text>
+          <rect x="272" y="260" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+          <text x="310" y="278" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="10.5">UPDATE</text>
+          <rect x="360" y="260" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+          <text x="398" y="278" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="10.5">DELETE</text>
+        </svg>`,
       password: `
         <svg viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Password Strength Checker preview">
           <rect width="640" height="380" fill="#FAFAFA"/>
