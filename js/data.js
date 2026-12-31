@@ -13,13 +13,12 @@ window.PORTFOLIO_DATA = {
     monogram: "AG",
     headline: "First-year student building clean Python utilities & software.",
     intro:
-      "I'm Aditya Gupta, a 1st-year student at IILM Gurugram learning software engineering fundamentals and building practical, well-documented Python projects on GitHub.",
-    availability: "1st-year student · Open to learning & collaboration",
+      "I'm Aditya Gupta, a 1st-year B.Tech AI & ML student at IILM Gurugram learning software engineering fundamentals and building practical, well-documented Python projects on GitHub.",
+    availability: "1st-year B.Tech AI & ML · Open to learning & collaboration",
     location: "Gurugram, India",
-    focus: "Python · Problem Solving",
-    graduation: "1st Year · IILM Gurugram",
-    // TODO: Add your real email address (not public on GitHub)
-    email: "",
+    focus: "Python · AI & ML",
+    graduation: "B.Tech AI & ML · 1st Year",
+    email: "adityagupta8136@gmail.com",
     resumeUrl: "./assets/resume.html",
     // TODO: Replace with "./assets/profile.jpg" after adding your photo in /assets
     avatarUrl: "./assets/avatar-placeholder.svg",
@@ -205,8 +204,7 @@ window.PORTFOLIO_DATA = {
       period: "2026 — Present",
       gpa: "1st Year",
       school: "IILM University, Gurugram",
-      // TODO: Replace with your exact degree & branch (e.g., B.Tech in Computer Science & Engineering)
-      degree: "Undergraduate Student — 1st Year",
+      degree: "B.Tech in Artificial Intelligence & Machine Learning (AI & ML)",
       location: "Gurugram, Haryana, India",
       highlights: [
         "Building a strong foundation in Python programming, object-oriented design, and algorithmic problem solving.",
