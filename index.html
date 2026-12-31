@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Gupta — Student Portfolio</title>
+  <meta
+    name="description"
+    content="Minimalist portfolio of Aditya Gupta — 1st-year student at IILM Gurugram showcasing Python projects, skills, and education."
+  />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta property="og:title" content="Aditya Gupta — Student Portfolio" />
+  <meta
+    property="og:description"
+    content="1st-year student at IILM Gurugram building practical, well-documented Python utilities and clean software."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Reading / scroll progress hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimal sticky navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#about" class="brand" id="nav-brand" aria-label="Home">
+        <span class="brand-mark" id="brand-monogram">AG</span>
+        <span class="brand-name" id="brand-name">Aditya Gupta</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link active" data-section="about">About</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Introduction -->
+    <section id="about" class="hero section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-pill" id="availability-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="availability-text">1st-year student · Open to learning &amp; collaboration</span>
+            </div>
+
+            <h1 class="hero-title" id="hero-title">
+              First-year student building clean Python utilities &amp; software.
+            </h1>
+
+            <p class="hero-subtitle" id="hero-subtitle">
+              I'm Aditya Gupta, a 1st-year student at IILM Gurugram learning software engineering fundamentals and building practical, well-documented Python projects on GitHub.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                View Projects
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+              <a href="./assets/resume.html" class="btn-text" id="resume-link" target="_blank" rel="noopener noreferrer">
+                Resume
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="social-row" id="hero-socials" aria-label="Social links"></div>
+          </div>
+
+          <aside class="hero-aside" aria-label="Profile overview">
+            <div class="profile-card">
+              <div class="profile-media">
+                <img
+                  id="profile-image"
+                  src="./assets/avatar-placeholder.svg"
+                  alt="Minimalist editorial portrait placeholder"
+                  width="320"
+                  height="320"
+                />
+              </div>
+              <div class="profile-meta">
+                <div class="profile-meta-row">
+                  <span class="meta-label">Location</span>
+                  <span class="meta-value" id="profile-location">Gurugram, India</span>
+                </div>
+                <div class="profile-meta-row">
+                  <span class="meta-label">Focus</span>
+                  <span class="meta-value" id="profile-focus">Python · Problem Solving</span>
+                </div>
+                <div class="profile-meta-row">
+                  <span class="meta-label">Education</span>
+                  <span class="meta-value" id="profile-grad">1st Year · IILM Gurugram</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Subtle horizontal metrics strip -->
+        <div class="stats-strip" id="stats-strip" aria-label="Quick highlights"></div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="projects" class="section section-bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow"><span class="mono">01</span> Selected Work</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-desc">
+              A curated selection of academic, hackathon, and personal projects focused on clarity, performance, and real-world utility.
+            </p>
+          </div>
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills" class="section section-bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow"><span class="mono">02</span> Capabilities</p>
+            <h2 class="section-title">Skills &amp; Stack</h2>
+            <p class="section-desc">
+              Languages, frameworks, and design foundations I use regularly to take ideas from wireframe to production.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements -->
+    <section id="education" class="section section-bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow"><span class="mono">03</span> Background</p>
+            <h2 class="section-title">Education</h2>
+            <p class="section-desc">
+              Academic foundation, relevant coursework, and extracurricular work that shape how I approach problem-solving.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline" id="education-timeline"></div>
+
+        <div class="achievements-block">
+          <h3 class="subsection-title">Achievements &amp; Experience</h3>
+          <div class="achievements-grid" id="achievements-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-bordered contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-eyebrow"><span class="mono">04</span> Contact</p>
+          <h2 class="contact-title">Let's build something thoughtful together.</h2>
+          <p class="contact-desc" id="contact-desc">
+            I'm actively looking for internship opportunities, research collaborations, and interesting side projects. Feel free to reach out anytime.
+          </p>
+
+          <div class="contact-actions" id="contact-actions">
+            <a href="https://github.com/adityagupta8136-create" class="btn btn-primary" id="email-cta" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span id="email-display">Connect on GitHub</span>
+            </a>
+
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="contact-socials" id="contact-socials"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">
+        © <span id="current-year"></span> Aditya Gupta. Built cleanly for GitHub Pages.
+      </p>
+      <a href="#about" class="back-to-top" aria-label="Back to top">
+        Back to top
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      tabindex="-1"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-meta mono" id="modal-meta"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
