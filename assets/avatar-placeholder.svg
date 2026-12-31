@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <rect width="360" height="360" fill="#FAFAFA"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#EAEAEA" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="360"/>
+    <line x1="120" y1="0" x2="120" y2="360"/>
+    <line x1="180" y1="0" x2="180" y2="360"/>
+    <line x1="240" y1="0" x2="240" y2="360"/>
+    <line x1="300" y1="0" x2="300" y2="360"/>
+    <line x1="0" y1="60" x2="360" y2="60"/>
+    <line x1="0" y1="120" x2="360" y2="120"/>
+    <line x1="0" y1="180" x2="360" y2="180"/>
+    <line x1="0" y1="240" x2="360" y2="240"/>
+    <line x1="0" y1="300" x2="360" y2="300"/>
+  </g>
+
+  <!-- Minimalist geometric portrait silhouette -->
+  <circle cx="180" cy="180" r="118" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="180" cy="142" r="40" fill="#111111"/>
+  <path d="M104 268C104 226.026 138.026 194 180 194C221.974 194 256 226.026 256 268" fill="#111111"/>
+
+  <!-- Subtle accent ring -->
+  <circle cx="180" cy="180" r="118" stroke="#111111" stroke-opacity="0.06" stroke-width="8"/>
+
+  <!-- Corner label hint (replace with your real photo in assets/) -->
+  <rect x="114" y="308" width="132" height="24" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text
+    x="180"
+    y="324"
+    text-anchor="middle"
+    fill="#71717A"
+    font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+    font-size="10"
+    letter-spacing="0.4"
+  >YOUR PHOTO HERE</text>
+</svg>
