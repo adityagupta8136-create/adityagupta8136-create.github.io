@@ -212,7 +212,17 @@ window.PORTFOLIO_DATA = {
       ],
       coursework: ["Python Programming", "Object-Oriented Programming", "Problem Solving", "Technical Documentation"],
     },
-    // TODO: Add your 12th / senior secondary school details if you'd like them listed here
+    {
+      period: "Class XII",
+      gpa: "74% · CBSE",
+      school: "CBSE Board — Senior Secondary (12th)",
+      degree: "All India Senior School Certificate Examination",
+      location: "India",
+      highlights: [
+        "Completed Class 12 CBSE Board examinations with 74% aggregate.",
+      ],
+      coursework: [],
+    },
   ],
 
   achievements: [
