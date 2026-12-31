@@ -36,14 +36,38 @@ window.PORTFOLIO_DATA = {
   },
 
   stats: [
-    { value: "5", label: "Public Python projects on GitHub" },
+    { value: "6", label: "Public Python projects on GitHub" },
     { value: "1st Year", label: "Student at IILM Gurugram" },
     { value: "Python 3", label: "Primary programming language" },
   ],
 
-  categories: ["All", "CLI Tools", "Text Processing", "Automation"],
+  categories: ["All", "CLI Tools", "Database", "Text Processing", "Automation"],
 
   projects: [
+    {
+      id: "employee-management-system",
+      title: "Employee Management System",
+      year: "2026",
+      category: "Database",
+      summary:
+        "Menu-driven Python & MySQL CLI application for managing employee records with parameterized CRUD queries, duplicate-email handling, and input validation.",
+      tech: ["Python 3", "MySQL", "PyMySQL", "SQL CRUD"],
+      repoUrl: "https://github.com/adityagupta8136-create/employee-management-system",
+      previewType: "database",
+      caseStudy: {
+        overview:
+          "A command-line employee directory backed by MySQL and PyMySQL, supporting full Create, Read, Update, and Delete workflows from an interactive menu.",
+        problem:
+          "Managing structured employee records manually or in flat files leads to duplicate emails, invalid numeric entries, and brittle updates.",
+        solution:
+          "Built modular database operations using parameterized %s SQL queries, IntegrityError catching for unique email constraints, rowcount checks on updates/deletes, and environment-variable credentials.",
+        outcomes: [
+          "Implements all 4 CRUD operations (Add, View, Update Salary, Delete) with clean connection teardown.",
+          "Protects against SQL injection via parameterized queries and validates numeric IDs and salaries.",
+          "Includes a reproducible schema.sql and environment-variable config for safe GitHub hosting.",
+        ],
+      },
+    },
     {
       id: "password-strength-checker",
       title: "Password Strength Checker",
@@ -183,9 +207,9 @@ window.PORTFOLIO_DATA = {
       items: ["Python 3", "Type Annotations", "Object-Oriented Programming", "File I/O", "Regular Expressions (re)"],
     },
     {
-      title: "Libraries & Modules",
-      description: "Standard library modules and third-party packages used in my utilities.",
-      items: ["plyer", "demoji", "datetime", "getpass", "Unicode & String Processing"],
+      title: "Libraries & Databases",
+      description: "Database connectors, standard library modules, and packages used in my utilities.",
+      items: ["MySQL", "PyMySQL", "SQL & CRUD", "plyer", "demoji", "datetime", "getpass"],
     },
     {
       title: "Developer Tools & Workflow",
@@ -228,9 +252,9 @@ window.PORTFOLIO_DATA = {
   achievements: [
     {
       year: "2026",
-      title: "5 Open-Source Python Projects",
+      title: "6 Open-Source Python Projects",
       detail:
-        "Published five documented repositories on GitHub covering CLI utilities, OOP, regex text transformation, and desktop automation.",
+        "Published six documented repositories on GitHub covering MySQL CRUD systems, CLI utilities, OOP, regex text transformation, and desktop automation.",
     },
     {
       year: "2026",
